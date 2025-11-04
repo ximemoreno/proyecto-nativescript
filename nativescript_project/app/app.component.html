@@ -1,0 +1,13 @@
+<ActionBar title="Mi App NS"></ActionBar>
+<GridLayout rows="auto, *">
+  <!-- SideDrawer header/menu simplified -->
+  <StackLayout class="drawer" row="0">
+    <Label text="Menú"></Label>
+    <Button text="Feature A" [nsRouterLink]="['/new-feature/a']"></Button>
+    <Button text="Feature B" [nsRouterLink]="['/new-feature/b']"></Button>
+  </StackLayout>
+
+  <GridLayout row="1">
+    <page-router-outlet></page-router-outlet>
+  </GridLayout>
+</GridLayout>

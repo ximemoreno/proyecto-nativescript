@@ -1,0 +1,11 @@
+{
+  "name": "nativescript-drawer-sample",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ns run android"
+  },
+  "dependencies": {
+    "@angular/core": "^14.0.0",
+    "@nativescript/angular": "^13.0.0"
+  }
+}
